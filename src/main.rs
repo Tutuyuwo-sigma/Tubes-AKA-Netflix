@@ -56,7 +56,7 @@ struct ShellSort;
 
 impl Sorter for ShellSort {
     fn name(&self) -> &'static str {
-        "Shell Sort"
+        "Shell Short"
     }
 
     fn sort(&self, data: &mut [Show]) -> u64 {
