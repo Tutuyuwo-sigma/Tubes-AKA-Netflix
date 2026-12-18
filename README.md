@@ -11,11 +11,11 @@
 
 | Atribut | Keterangan |
 | :--- | :--- |
-| **Penyusun / Tim** | [Nama Kamu / Kelompok] |
-| **NIM** | [NIM Kamu] |
-| **Dosen Pengampu** | [Nama Dosen Pengampu] |
-| **Mata Kuliah** | [Nama Mata Kuliah, mis. Analisis Kompleksitas Algoritma] |
-| **Bahasa Pemrograman** | Rust (Stable) |
+| **Penyusun / Tim** | [Maelridzky Kahidz Agdana] | [Ghifari Bima Adji]
+| **NIM** | [103022500085] | [103022500117]
+| **Dosen Pengampu** | [(OCH) MOCH NURUL INDRA AL FAUZAN] 
+| **Mata Kuliah** | [Analisis Kompleksitas Algoritma] 
+| **Bahasa Pemrograman** | Rust (Native) |
 | **Tanggal** | 18 Desember 2026 |
 | **Status** | `Accepted` (Disetujui) |
 
