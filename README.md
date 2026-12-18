@@ -2,7 +2,6 @@
 
 ![Status](https://img.shields.io/badge/Status-Accepted-success?style=flat-square)
 ![Language](https://img.shields.io/badge/Language-Rust-orange?style=flat-square&logo=rust)
-![Dataset](https://img.shields.io/bradge/Dataset-8%2C806_Titles-blue?style=flat-square)
 ![Pattern](https://img.shields.io/badge/Pattern-Strategy_Pattern-purple?style=flat-square)
 
 
@@ -31,8 +30,7 @@ Aplikasi katalog tontonan Netflix dibangun untuk mengurutkan **8.806 data** dari
 ---
 
 ## 2. Perbandingan & Bukti Benchmark
-
-Pengujian dilakukan dalam mode *release* menggunakan perintah:
-
-```bash
-cargo run --release
+Benchmark dijalankan pada 6 ukuran data ($n = 100, 200, 400, 600, 800, 1000$) dengan 3 skenario pengujian:
+- Best Case: Data sudah terurut ascending.
+- Average Case: Data diacak menggunakan Xorshift64 + Fisher-Yates shuffle.
+- Worst Case: Data terurut descending.
