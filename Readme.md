@@ -37,12 +37,11 @@ Benchmark dijalankan pada 6 ukuran data ($n = 100, 200, 400, 600, 800, 1000$) de
 - Worst Case: Data terurut descending.
 
 ### 2.1 Best Case
-<img width="447" height="321" alt="Best Case" src="https://github.com/user-attachments/assets/02adc2d4-75c9-4a41-9b4f-3de2a6f06de2" />
+<img width="450" alt="Best Case" src="https://github.com/user-attachments/assets/02adc2d4-75c9-4a41-9b4f-3de2a6f06de2" />
 
 ### 2.2 Average Case
-<img width="472" height="315" alt="Average Case" src="https://github.com/user-attachments/assets/76dd225d-28bc-4904-b8e5-b1142e551da3" />
+<img width="450" alt="Average Case" src="https://github.com/user-attachments/assets/76dd225d-28bc-4904-b8e5-b1142e551da3" />
 
 ### 2.3 Worst Case
-<img width="416" height="327" alt="Worst Case" src="https://github.com/user-attachments/assets/a1e3c807-7d08-4676-acec-53dd2f2b1457" />
-
+<img width="450" alt="Worst Case" src="https://github.com/user-attachments/assets/a1e3c807-7d08-4676-acec-53dd2f2b1457" />
 
