@@ -45,3 +45,41 @@ Benchmark dijalankan pada 6 ukuran data ($n = 100, 200, 400, 600, 800, 1000$) de
 ### 2.3 Worst Case
 <img width="450" alt="Worst Case" src="https://github.com/user-attachments/assets/a1e3c807-7d08-4676-acec-53dd2f2b1457" />
 
+### 2.4 Analisis Temuan
+
+Berdasarkan hasil pengujian benchmark pada $n = 100$ hingga $n = 1000$ untuk ketiga skenario (*best*, *average*, dan *worst case*):
+
+- **Jumlah Perbandingan (`comparisons`):**  
+  Merge Sort selalu jauh lebih efisien dibanding Shell Sort di seluruh skenario. Pada $n = 1000$:
+  - *Best Case:* Merge Sort **4.932** vs Shell Sort **8.006**
+  - *Average Case:* Merge Sort **8.546** vs Shell Sort **9.675**
+  - *Worst Case:* Merge Sort **5.622** vs Shell Sort **8.717**
+
+- **Waktu Eksekusi Nyata (`ms`):**  
+  Pada rentang data kecil hingga $n = 1000$, **Shell Sort** justru lebih sering unggul (contoh pada $n = 1000$ *average case*: **1,83 ms** vs **2,31 ms**). Hal ini terjadi karena Shell Sort bekerja secara *in-place* tanpa alokasi *heap*, sedangkan Merge Sort pada Rust memiliki *overhead* alokasi buffer `Vec` sementara dan proses `clone()` string berulang kali pada `struct Show` selama rekursi.
+
+---
+
+## 3. Keputusan (Decision)
+
+- **Untuk ukuran data kecil hingga menengah ($n \le 1000$) atau lingkungan dengan keterbatasan memori (RAM):**  
+  **Shell Sort** sangat layak dan praktis digunakan karena hemat memori ($O(1)$) serta memiliki waktu eksekusi nyata yang lebih cepat pada rentang data ini.
+
+- **Untuk skala produksi atau data yang terus bertambah besar ($n \gg 1000$):**  
+  **Merge Sort** dipilih sebagai algoritma utama karena jaminan kompleksitas waktu $O(n \log n)$ yang stabil di seluruh skenario (*best*, *average*, dan *worst case*), serta sifatnya yang *stable* (tidak mengacak urutan judul pada `rating` yang sama).
+
+---
+
+## 4. Konsekuensi (Consequences)
+
+- **Positif:** Performa tetap terprediksi di $O(n \log n)$ seiring pertumbuhan katalog Netflix dan hasil pengurutan tetap *stable*.
+- **Negatif / Trade-off:** Kebutuhan memori sementara meningkat sebanding dengan ukuran data ($O(n)$), dan terdapat sedikit *overhead* alokasi pada data berukuran kecil dibandingkan Shell Sort.
+
+---
+
+## 5. Cara Menjalankan Program
+
+Pastikan **Rust (Cargo)** sudah terinstal di perangkatmu, lalu jalankan perintah berikut di terminal:
+
+```bash
+cargo run --release
