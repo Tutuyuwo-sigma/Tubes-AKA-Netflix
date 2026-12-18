@@ -35,3 +35,6 @@ Benchmark dijalankan pada 6 ukuran data ($n = 100, 200, 400, 600, 800, 1000$) de
 - Best Case: Data sudah terurut ascending.
 - Average Case: Data diacak menggunakan Xorshift64 + Fisher-Yates shuffle.
 - Worst Case: Data terurut descending.
+
+### 2.1 Best Case
+
