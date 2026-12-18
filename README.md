@@ -37,4 +37,5 @@ Benchmark dijalankan pada 6 ukuran data ($n = 100, 200, 400, 600, 800, 1000$) de
 - Worst Case: Data terurut descending.
 
 ### 2.1 Best Case
+<img width="554" height="554" alt="images (3)" src="https://github.com/user-attachments/assets/44d9f37a-3c67-46d4-8d9e-db07d77b0385" />
 
