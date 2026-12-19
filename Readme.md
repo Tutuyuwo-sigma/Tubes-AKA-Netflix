@@ -2,7 +2,6 @@
 
 ![Status](https://img.shields.io/badge/Status-Accepted-success?style=flat-square)
 ![Language](https://img.shields.io/badge/Language-Rust-orange?style=flat-square&logo=rust)
-![Pattern](https://img.shields.io/badge/Pattern-Strategy_Pattern-purple?style=flat-square)
 ![Dataset](https://img.shields.io/badge/Dataset-8%2C806_Titles-blue?style=flat-square)
 
 
