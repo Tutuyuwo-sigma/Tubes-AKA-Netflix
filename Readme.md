@@ -83,3 +83,17 @@ Pastikan **Rust (Cargo)** sudah terinstal di perangkatmu, lalu jalankan perintah
 
 ```bash
 cargo run --release
+```
+
+---
+
+## 6. Kesimpulan
+
+Berdasarkan hasil benchmark pada $n = 100$ hingga $1000$, **Shell Sort masih layak digunakan, tetapi terbatas pada kondisi tertentu.**
+
+Untuk data kecil hingga menengah ($n \leq 1000$) atau lingkungan dengan memori terbatas, Shell Sort sudah memadai. Algoritma ini hemat memori (`O(1)`) dan lebih cepat pada 15 dari 18 pengukuran, misalnya pada $n = 1000$ *average case*: 1,83 ms vs 2,31 ms. Keunggulan ini terutama disebabkan oleh *overhead* alokasi `Vec` dan `clone()` string pada Merge Sort, bukan karena Shell Sort lebih baik secara teori.
+
+Di sisi lain, Merge Sort selalu melakukan perbandingan lebih sedikit di semua skenario, dan mulai lebih cepat pada *worst case* $n = 1000$ (1,76 ms vs 1,99 ms). Dengan kompleksitas stabil `O(n log n)` serta sifatnya yang *stable*, Merge Sort lebih sesuai untuk data yang terus bertambah ($n \gg 1000$), dengan konsekuensi memori tambahan `O(n)`.
+
+Perlu dicatat bahwa benchmark baru mencakup $n \leq 1000$, sedangkan dataset berisi 8.806 data. Untuk data yang lebih besar, kesimpulan ini masih bersandar pada analisis teoretis dan perlu dikonfirmasi dengan pengujian lanjutan.
+
